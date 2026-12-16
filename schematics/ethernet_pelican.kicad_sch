@@ -120,17 +120,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "C_CC0603CG100V102JN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "CC0603CG100V102JN_1_1"
 				(polyline
 					(pts
@@ -380,17 +369,6 @@
 				)
 			)
 			(property "ki_keywords" "GRM155R61A105KE15D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CAP_chip2_1X0p5_MUR CAP_chip2_1X0p5_MUR-M CAP_chip2_1X0p5_MUR-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -660,17 +638,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "CAP_GRM155R61A106ME11_MUR CAP_GRM155R61A106ME11_MUR-M CAP_GRM155R61A106ME11_MUR-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "GRM155R61A106ME11D_1_1"
 				(polyline
 					(pts
@@ -920,17 +887,6 @@
 				)
 			)
 			(property "ki_keywords" "GRM155R71C104KA88D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CAP_GRM_155_MUR CAP_GRM_155_MUR-M CAP_GRM_155_MUR-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1200,17 +1156,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "CAP_GRM18ME15D_1P6XP8_MUR CAP_GRM18ME15D_1P6XP8_MUR-M CAP_GRM18ME15D_1P6XP8_MUR-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "GRM188R61A226ME15D_1_1"
 				(polyline
 					(pts
@@ -1460,17 +1405,6 @@
 				)
 			)
 			(property "ki_keywords" "GRM188R61A475KE15D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CAP_GRM18KE15D_1P6XP8_MUR CAP_GRM18KE15D_1P6XP8_MUR-M CAP_GRM18KE15D_1P6XP8_MUR-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2219,17 +2153,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "C_0_1"
 				(polyline
 					(pts
@@ -2363,17 +2286,6 @@
 				)
 			)
 			(property "ki_keywords" "quartz ceramic resonator oscillator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Crystal*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2573,17 +2485,6 @@
 				)
 			)
 			(property "ki_keywords" "quartz ceramic resonator oscillator"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Crystal*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2845,17 +2746,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "D_Schottky_0_1"
 				(polyline
 					(pts
@@ -3000,17 +2890,6 @@
 				)
 			)
 			(property "ki_keywords" "L ferrite bead inductor filter"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3166,17 +3045,6 @@
 				)
 			)
 			(property "ki_keywords" "inductor choke coil reactor magnetic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3343,17 +3211,6 @@
 				)
 			)
 			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5637,17 +5494,6 @@
 				)
 			)
 			(property "ki_keywords" "RC0402FR-0710KL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8457,7 +8303,7 @@
 		)
 		(uuid "13c00a13-86be-4d71-8d19-77911b1a908d")
 	)
-	(label "USB_CONN_P"
+	(label "USB_CONN_ETH_P"
 		(at 156.21 54.61 180)
 		(effects
 			(font
@@ -8547,7 +8393,7 @@
 		)
 		(uuid "26baa3a3-3201-4a59-ab3d-d9f723224cab")
 	)
-	(label "USB_CONN_N"
+	(label "USB_CONN_ETH_N"
 		(at 156.21 57.15 180)
 		(effects
 			(font
@@ -8597,7 +8443,7 @@
 		)
 		(uuid "3c3764b2-223f-4c00-b300-a50132efa187")
 	)
-	(label "USB_CONN_N"
+	(label "USB_CONN_ETH_N"
 		(at 156.21 62.23 180)
 		(effects
 			(font
@@ -8627,7 +8473,7 @@
 		)
 		(uuid "50c28044-8563-48d3-8d7d-bc3617ffc843")
 	)
-	(label "USB_CONN_P"
+	(label "USB_CONN_ETH_P"
 		(at 95.25 69.85 0)
 		(effects
 			(font
@@ -8917,7 +8763,7 @@
 		)
 		(uuid "d28a9093-ef09-4040-ac58-e3d39c9573fb")
 	)
-	(label "USB_CONN_N"
+	(label "USB_CONN_ETH_N"
 		(at 95.25 54.61 0)
 		(effects
 			(font
@@ -8977,7 +8823,7 @@
 		)
 		(uuid "e9391bd1-7cf1-45d4-a327-a3cc7fa917f1")
 	)
-	(label "USB_CONN_P"
+	(label "USB_CONN_ETH_P"
 		(at 156.21 59.69 180)
 		(effects
 			(font

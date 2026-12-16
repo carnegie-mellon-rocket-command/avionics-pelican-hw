@@ -99,17 +99,6 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "J_61300411121"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(symbol "61300411121_1_1"
 			(polyline
 				(pts

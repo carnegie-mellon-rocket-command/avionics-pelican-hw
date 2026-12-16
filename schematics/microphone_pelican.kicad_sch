@@ -98,17 +98,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "CAP_chip2_1X0p5_MUR CAP_chip2_1X0p5_MUR-M CAP_chip2_1X0p5_MUR-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "GRM155R61A105KE15D_1_1"
 				(polyline
 					(pts
@@ -359,17 +348,6 @@
 				)
 			)
 			(property "ki_keywords" "GRM155R71C104KA88D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CAP_GRM_155_MUR CAP_GRM_155_MUR-M CAP_GRM_155_MUR-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -773,17 +751,6 @@
 				)
 			)
 			(property "ki_keywords" "RC0402FR-072K2L 0402WGF2201TCE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

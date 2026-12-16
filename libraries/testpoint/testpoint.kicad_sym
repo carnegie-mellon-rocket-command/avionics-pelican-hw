@@ -79,17 +79,6 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Pin* Test*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(symbol "TestPoint_0_1"
 			(circle
 				(center 0 3.302)
@@ -189,17 +178,6 @@
 			)
 		)
 		(property "ki_keywords" "point tp"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Pin* Test*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -349,17 +327,6 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Pin* Test*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(symbol "TestPoint_Small_0_1"
 			(circle
 				(center 0 0)
@@ -472,17 +439,6 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Pin* Test*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(symbol "TestPoint_Square_0_1"
 			(rectangle
 				(start -0.762 0.762)
@@ -585,17 +541,6 @@
 			)
 		)
 		(property "ki_keywords" "test point tp"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Pin* Test*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -731,17 +676,6 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "Pin* Test*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(symbol "TestPoint_Flag_0_1"
 			(polyline
 				(pts
@@ -856,17 +790,6 @@
 			)
 		)
 		(property "ki_keywords" "test point tp"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Pin* Test*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -99,17 +99,6 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "SW_PTS526SK15SMTR2LFS"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(symbol "PTS526SK15SMTR2LFS_1_1"
 			(polyline
 				(pts

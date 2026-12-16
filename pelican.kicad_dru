@@ -38,4 +38,17 @@
 
 (rule "Bridge USB intra-pair skew" (condition "A.inDiffPair('*BR_USB')") (constraint skew (max 0.25mm)))
 
-(rule "Bridge connector USB intra-pair skew" (condition "A.inDiffPair('*USB_CONN')") (constraint skew (max 0.25mm)))
+(rule "Main connector USB intra-pair skew" (condition "A.inDiffPair('*USB_CONN_MAIN')") (constraint skew (max 0.25mm)))
+(rule "Bridge connector USB intra-pair skew" (condition "A.inDiffPair('*USB_CONN_ETH')") (constraint skew (max 0.25mm)))
+
+(rule "CSI CLK intra-pair skew"
+	(condition "A.inDiffPair('CSI_CLK')")
+	(constraint skew (max 0.5mm)))
+
+(rule "CSI D0 intra-pair skew"
+	(condition "A.inDiffPair('CSI_D0')")
+	(constraint skew (max 0.5mm)))
+
+(rule "CSI D1 intra-pair skew"
+	(condition "A.inDiffPair('CSI_D1')")
+	(constraint skew (max 0.5mm)))

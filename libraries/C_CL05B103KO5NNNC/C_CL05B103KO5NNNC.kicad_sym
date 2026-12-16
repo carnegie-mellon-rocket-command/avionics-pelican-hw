@@ -90,15 +90,6 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "C_CL05B103KO5NNNC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(symbol "CL05B103KO5NNNC_1_1"
 			(polyline
 				(pts

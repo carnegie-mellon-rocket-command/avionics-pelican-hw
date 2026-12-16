@@ -98,17 +98,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "CAP_GRM_155_MUR CAP_GRM_155_MUR-M CAP_GRM_155_MUR-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "GRM155R71C104KA88D_1_1"
 				(polyline
 					(pts
@@ -884,17 +873,6 @@
 				)
 			)
 			(property "ki_keywords" "LTST-C193KRKT-5A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED_LTST-C193KGKT-5A_LTO LED_LTST-C193KGKT-5A_LTO-M LED_LTST-C193KGKT-5A_LTO-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1952,17 +1930,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "RC0402FR-07100RL_1_1"
 				(polyline
 					(pts
@@ -2285,17 +2252,6 @@
 				)
 			)
 			(property "ki_keywords" "RC0402FR-074K7L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

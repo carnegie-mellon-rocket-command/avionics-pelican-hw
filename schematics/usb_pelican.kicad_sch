@@ -98,17 +98,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "CAP_GRM_155_MUR CAP_GRM_155_MUR-M CAP_GRM_155_MUR-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "GRM155R71C104KA88D_1_1"
 				(polyline
 					(pts
@@ -1279,17 +1268,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "RC0402FR-07100KL_1_1"
 				(polyline
 					(pts
@@ -1611,17 +1589,6 @@
 				)
 			)
 			(property "ki_keywords" "RC0402FR-0710KL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1964,17 +1931,6 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(symbol "RC0402FR-07200KL_1_1"
 				(polyline
 					(pts
@@ -2297,17 +2253,6 @@
 				)
 			)
 			(property "ki_keywords" "RC0402FR-075K1L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3421,7 +3366,7 @@
 		)
 		(uuid "08e11b8b-dace-42e3-854b-526a1d7af898")
 	)
-	(label "USB_CONN_P"
+	(label "USB_CONN_MAIN_P"
 		(at 76.2 58.42 0)
 		(effects
 			(font
@@ -3441,7 +3386,7 @@
 		)
 		(uuid "1b951442-639a-4604-8850-27337eddf037")
 	)
-	(label "USB_CONN_N"
+	(label "USB_CONN_MAIN_N"
 		(at 128.27 48.26 180)
 		(effects
 			(font
@@ -3451,7 +3396,7 @@
 		)
 		(uuid "29793f1d-799b-4947-87e7-11635caf625f")
 	)
-	(label "USB_CONN_N"
+	(label "USB_CONN_MAIN_N"
 		(at 128.27 53.34 180)
 		(effects
 			(font
@@ -3461,7 +3406,7 @@
 		)
 		(uuid "3d4ffb8c-8077-461d-8386-59077ec99566")
 	)
-	(label "USB_CONN_N"
+	(label "USB_CONN_MAIN_N"
 		(at 76.2 43.18 0)
 		(effects
 			(font
@@ -3471,7 +3416,7 @@
 		)
 		(uuid "92b711f9-3e81-4959-bc35-a351cdedcd12")
 	)
-	(label "USB_CONN_P"
+	(label "USB_CONN_MAIN_P"
 		(at 128.27 45.72 180)
 		(effects
 			(font
@@ -3481,7 +3426,7 @@
 		)
 		(uuid "af320b75-029d-462f-9450-40d4befc51be")
 	)
-	(label "USB_CONN_P"
+	(label "USB_CONN_MAIN_P"
 		(at 128.27 50.8 180)
 		(effects
 			(font

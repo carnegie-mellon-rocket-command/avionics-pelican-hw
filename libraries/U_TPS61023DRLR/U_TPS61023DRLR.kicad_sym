@@ -87,17 +87,6 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "DRL0006A"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(symbol "TPS61023DRLR_0_1"
 			(pin input line
 				(at 17.78 -5.08 180)

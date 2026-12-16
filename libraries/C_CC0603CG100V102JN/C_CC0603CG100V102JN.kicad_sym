@@ -90,15 +90,6 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "C_CC0603CG100V102JN"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(symbol "CC0603CG100V102JN_1_1"
 			(polyline
 				(pts
