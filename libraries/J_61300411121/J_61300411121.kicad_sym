@@ -55,7 +55,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector, Header, 4 Position, 2.54mm Pitch, Through Hole"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

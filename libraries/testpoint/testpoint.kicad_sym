@@ -57,7 +57,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -177,7 +177,7 @@
 				)
 			)
 		)
-		(property "Description" "2-polar test point"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -327,7 +327,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -450,7 +450,7 @@
 				)
 			)
 		)
-		(property "Description" "test point"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -573,7 +573,7 @@
 				)
 			)
 		)
-		(property "Description" "test point (alternative probe-style design)"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -709,7 +709,7 @@
 				)
 			)
 		)
-		(property "Description" "test point (alternative flag-style design)"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -844,7 +844,7 @@
 				)
 			)
 		)
-		(property "Description" "test point (alternative shape)"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

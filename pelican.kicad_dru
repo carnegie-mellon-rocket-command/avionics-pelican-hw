@@ -1,8 +1,8 @@
 (version 1)
 
 # 100BASE-TX is loose; match P/N within each pair only
-(rule "ETH intra-pair skew"
-	(condition "A.inDiffPair('ETH_*')")
+(rule "ETH TX intra-pair skew"
+	(condition "A.inDiffPair('ETH_TX')")
 	(constraint skew (max 1mm)))
 
 # one rule per pair: a shared '*USB*' condition made KiCad compare all four nets to one group length
@@ -27,8 +27,15 @@
 	(condition "A.NetName == 'VUSB'")
 	(constraint track_width (min 0.35mm)))
 
-# Pad-stub waiver: tracks under 0.25mm long are necks into 0.3mm pads, not current-carrying runs.
-(rule "pad stub width waiver"
-	(severity ignore)
-	(condition "A.Type == 'Track' && A.Length < 0.25mm")
-	(constraint track_width (min 0.1mm)))
+# Removed: the old "pad stub width waiver" used A.Length, which KiCad 10 cannot evaluate; the parse error made KiCad drop
+# every custom rule in this file. Track neck-downs into fine-pitch pads now show as the warnings above; review them by hand.
+
+(rule "ETH RX intra-pair skew" (condition "A.inDiffPair('ETH_RX')") (constraint skew (max 1mm)))
+
+(rule "Bridge TX intra-pair skew" (condition "A.inDiffPair('*LAN_TX')") (constraint skew (max 1mm)))
+
+(rule "Bridge RX intra-pair skew" (condition "A.inDiffPair('*LAN_RX')") (constraint skew (max 1mm)))
+
+(rule "Bridge USB intra-pair skew" (condition "A.inDiffPair('*BR_USB')") (constraint skew (max 0.25mm)))
+
+(rule "Bridge connector USB intra-pair skew" (condition "A.inDiffPair('*USB_CONN')") (constraint skew (max 0.25mm)))

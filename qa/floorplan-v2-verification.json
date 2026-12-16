@@ -1,0 +1,37 @@
+{
+  "fixed_parts_verified": [
+    "USB701",
+    "MIPI_J401",
+    "MIC_M501",
+    "CN201",
+    "uSD_J601",
+    "J801",
+    "BAT_LED201",
+    "CAM_LED401",
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "footprints": 189,
+  "minimum_fab_body_gap_mm": 0.6332999999999913,
+  "placement_violations": 0,
+  "schematic_parity_issues": 0,
+  "unconnected_items": 462,
+  "soc": {
+    "position_mm": [
+      207.0,
+      120.5
+    ],
+    "angle_deg": -90.0,
+    "side": "B"
+  },
+  "dnp_parts": [
+    "RTC_Y302",
+    "C306",
+    "C307",
+    "MASKROM_JP301"
+  ],
+  "deferred_silkscreen_warnings": 37,
+  "text_labels_hidden": true,
+  "original_border_artwork_restored": true
+}

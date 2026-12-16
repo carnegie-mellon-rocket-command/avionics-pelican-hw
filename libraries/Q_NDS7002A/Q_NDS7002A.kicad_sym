@@ -55,7 +55,7 @@
 				)
 			)
 		)
-		(property "Description" "MOSFET N-Ch 60V 115mA Logic Level Enhancement SOT-23"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

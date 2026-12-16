@@ -55,7 +55,7 @@
 				)
 			)
 		)
-		(property "Description" "Tactile switch, SPST-NO, top actuated, SMD, 5.2x5.2mm. Pins 1+2 are one terminal (redundant legs), pins 3+4 are the other terminal (redundant legs) - internally shorted in pairs, per official C&K/LCSC schematic convention"
+		(property "Description" ""
 			(at 0 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)

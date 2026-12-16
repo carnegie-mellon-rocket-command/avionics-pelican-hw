@@ -49,7 +49,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+		(property "Description" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -150,7 +150,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VIN\""
+		(property "Description" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -275,7 +275,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VOUT\""
+		(property "Description" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -400,7 +400,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GNDEARTH\""
+		(property "Description" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -537,7 +537,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GNDCHASSIS\" , global ground"
+		(property "Description" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -720,7 +720,7 @@
 				)
 			)
 		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
+		(property "Description" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

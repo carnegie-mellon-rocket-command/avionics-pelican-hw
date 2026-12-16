@@ -336,7 +336,7 @@
 					)
 				)
 			)
-			(property "Description" "Connector, microSD Card Socket, Push-Push, 10 Position, SMD"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2354,7 +2354,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2469,7 +2469,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2608,7 +2608,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"VIN\""
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2786,16 +2786,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 41.91) (xy 113.03 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "016b277c-20ed-4b43-9e1d-29adfb1a854d")
-	)
-	(wire
-		(pts
 			(xy 73.66 71.12) (xy 66.04 71.12)
 		)
 		(stroke
@@ -2853,6 +2843,16 @@
 			(type default)
 		)
 		(uuid "21f5598d-68a9-406e-8725-b95bccb8b040")
+	)
+	(wire
+		(pts
+			(xy 73.66 41.91) (xy 88.9 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32c7b398-da6a-4fd2-a9df-4fa302d48d1d")
 	)
 	(wire
 		(pts
@@ -2986,6 +2986,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 41.91) (xy 113.03 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2fc9337-0ea9-4bf8-8d1b-58b21f27127a")
+	)
+	(wire
+		(pts
 			(xy 100.33 59.69) (xy 113.03 59.69)
 		)
 		(stroke
@@ -3003,6 +3013,16 @@
 			(type default)
 		)
 		(uuid "fc68149e-5984-4972-8380-ee03287a66c7")
+	)
+	(label "SDMMC_CLK"
+		(at 80 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a89f01e-5fa3-4153-89a5-e3edd43c6270")
 	)
 	(label "SDMMC_D2"
 		(at 113.03 31.75 180)
@@ -3054,7 +3074,7 @@
 		)
 		(uuid "ca053c13-cabc-4b2e-8c33-6324c257400a")
 	)
-	(label "SDMMC_CLK"
+	(label "SDMMC_CLK_CARD"
 		(at 113.03 41.91 180)
 		(effects
 			(font
@@ -3095,6 +3115,109 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "R_RC0402FR:RC0402FR-0710KL")
+		(at 88.9 41.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05dabbcd-4aa0-4369-a6d9-97dee64d37bc")
+		(property "Reference" "R604"
+			(at 88.9 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22R"
+			(at 88.9 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "R_RC0402FR:R_RC0402FR"
+			(at 88.9 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C25092"
+			(at 88.9 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF220JTCE"
+			(at 88.9 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d3d61c8-8ca2-4966-bf41-f3ee1cfe7b44")
+		)
+		(pin "2"
+			(uuid "661cdbeb-e5ee-416a-8774-fe887db0e949")
+		)
+		(instances
+			(project "pelican"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35/a85a53bb-5b50-475b-995a-b454556c96ce"
+					(reference "R604")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -3344,7 +3467,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+		(property "Description" ""
 			(at 100.33 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3421,7 +3544,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+		(property "Description" ""
 			(at 100.33 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3498,7 +3621,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" ""
 			(at 100.33 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3735,7 +3858,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" ""
 			(at 66.04 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3812,7 +3935,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
+		(property "Description" ""
 			(at 93.98 60.96 0)
 			(hide yes)
 			(show_name no)

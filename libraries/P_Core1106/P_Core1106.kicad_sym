@@ -50,7 +50,7 @@
 				)
 			)
 		)
-		(property "Description" "Core1106"
+		(property "Description" ""
 			(at 7.112 4.572 0)
 			(show_name no)
 			(do_not_autoplace no)

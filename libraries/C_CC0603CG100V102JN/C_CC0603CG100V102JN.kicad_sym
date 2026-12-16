@@ -72,7 +72,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1nF ±5% 100V C0G/NP0 0603 ceramic capacitor"
+		(property "Description" ""
 			(at 0 0 0)
 			(effects
 				(font

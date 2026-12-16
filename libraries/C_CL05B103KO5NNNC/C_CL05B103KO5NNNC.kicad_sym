@@ -72,7 +72,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10nF ±10% 16V X7R 0402 ceramic capacitor"
+		(property "Description" ""
 			(at 0 0 0)
 			(effects
 				(font

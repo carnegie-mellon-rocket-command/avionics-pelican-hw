@@ -1097,7 +1097,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1203,6 +1203,16 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 77.47) (xy 124.46 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05dabbcd-4aa0-4369-a6d9-97dee64d37bc")
+	)
+	(wire
+		(pts
 			(xy 83.82 73.66) (xy 119.38 73.66)
 		)
 		(stroke
@@ -1210,6 +1220,16 @@
 			(type default)
 		)
 		(uuid "1330f004-40e2-48de-8834-8b17e92e2080")
+	)
+	(wire
+		(pts
+			(xy 83.82 77.47) (xy 104.14 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "163ac307-da1f-49c3-9d12-05e937aefb57")
 	)
 	(wire
 		(pts
@@ -1253,16 +1273,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 77.47) (xy 124.46 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e1fa2fa-fc89-4d30-893d-2e9d24307fcf")
-	)
-	(wire
-		(pts
 			(xy 119.38 69.85) (xy 119.38 73.66)
 		)
 		(stroke
@@ -1301,16 +1311,6 @@
 		)
 		(uuid "f9fcbc22-e6a8-4824-805a-e93992aa567e")
 	)
-	(label "MIC0_N"
-		(at 124.46 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0fe4def7-56fa-4850-86fe-16ab011b58d9")
-	)
 	(label "MIC_BIAS"
 		(at 100.33 59.69 180)
 		(effects
@@ -1320,6 +1320,16 @@
 			(justify right bottom)
 		)
 		(uuid "3b5b7c93-1339-46c4-9537-422a9cb0a7aa")
+	)
+	(label "MIC0_N"
+		(at 93.98 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6d3d61c8-8ca2-4966-bf41-f3ee1cfe7b44")
 	)
 	(label "MIC0_P"
 		(at 119.38 73.66 180)
@@ -1352,6 +1362,109 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "C_GRM155R61A105KE15D:GRM155R61A105KE15D")
+		(at 104.14 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f71f479-5530-43a0-a885-a63874fedced")
+		(property "Reference" "C503"
+			(at 105.41 81.026 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 106.426 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "C_GRM155R61A105KE15D:C_GRM155R61A105KE15D"
+			(at 104.14 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C52923"
+			(at 104.14 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 104.14 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "785e8cb7-f6a0-4d6d-84bb-25b6fe51007c")
+		)
+		(pin "2"
+			(uuid "03ef1391-e627-4fb2-9b3e-1e6837410d34")
+		)
+		(instances
+			(project "pelican"
+				(path "/03ccc822-2fac-4029-af97-539e9460fe35/4aa55629-72f0-42cd-91f0-be24c8a25a9f"
+					(reference "C503")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -1599,7 +1712,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+		(property "Description" ""
 			(at 124.46 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -1772,7 +1885,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+		(property "Description" ""
 			(at 92.71 67.31 0)
 			(hide yes)
 			(show_name no)
