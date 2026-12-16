@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

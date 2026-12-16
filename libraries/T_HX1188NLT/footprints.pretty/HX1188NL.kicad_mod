@@ -37,7 +37,7 @@
 	(pad "8" smd rect (at 4.445 4.255) (size 0.76 1.65) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "20f2fd22-9291-48bb-8697-35e0b8b094fd"))
 	(pad "9" smd rect (at 4.445 -4.255) (size 0.76 1.65) (layers "F.Cu" "F.Mask" "F.Paste") (uuid "e43e974c-560b-45b9-ac0b-57e6d3c09772"))
 
-	(model "${KIPRJMOD}/libraries/3dmodels/EasyEDA/HX1188NLT.step"
+	(model "${KIPRJMOD}/libraries/T_HX1188NLT/HX1188NLT.step"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

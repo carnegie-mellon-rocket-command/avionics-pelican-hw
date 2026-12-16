@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+		(property "Footprint" "P_W25N01GVZEIG:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

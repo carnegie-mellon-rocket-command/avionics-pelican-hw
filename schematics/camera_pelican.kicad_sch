@@ -272,7 +272,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "J_0.5K-A-20PB:0.5K-A-20PB"
+		(symbol "J_0p5K-A-20PB:0.5K-A-20PB"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -298,7 +298,7 @@
 					)
 				)
 			)
-			(property "Footprint" "J_0.5K-A-20PB:J_0.5K-A-20PB"
+			(property "Footprint" "J_0p5K-A-20PB:J_0p5K-A-20PB"
 				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4919,7 +4919,7 @@
 		)
 	)
 	(symbol
-		(lib_id "J_0.5K-A-20PB:0.5K-A-20PB")
+		(lib_id "J_0p5K-A-20PB:0.5K-A-20PB")
 		(at 78.74 57.15 0)
 		(unit 1)
 		(body_style 1)
@@ -4952,7 +4952,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "J_0.5K-A-20PB:J_0.5K-A-20PB"
+		(property "Footprint" "J_0p5K-A-20PB:J_0p5K-A-20PB"
 			(at 78.74 82.55 0)
 			(hide yes)
 			(show_name no)

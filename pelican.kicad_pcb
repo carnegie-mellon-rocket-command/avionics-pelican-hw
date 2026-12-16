@@ -706,7 +706,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_SOD-523"
+	(footprint "D_RB521S-30:D_SOD-523"
 		(layer "F.Cu")
 		(uuid "030e16a6-97d3-45a7-94e3-242bb36a54b4")
 		(at 236.345 70.84822)
@@ -989,7 +989,7 @@
 			(uuid "384687bf-b2ee-45d1-a4cf-1e5674715136")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/KiCad/Diode_SMD.3dshapes/D_SOD-523.step"
+		(model "${KIPRJMOD}/libraries/D_RB521S-30/D_RB521S-30.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5823,7 +5823,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_1.6mm_M1.5"
+	(footprint "MountingHole:MountingHole_1p6mm_M1p5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "2be92e87-439b-4390-929a-77b481368726")
@@ -5842,7 +5842,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_1.6mm_M1.5"
+		(property "Value" "MountingHole_1p6mm_M1p5"
 			(at 0 2.55 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13291,7 +13291,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23-5"
+	(footprint "P_TLV62569DBVR:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "5e69b215-9cc8-4905-a154-6a5ef29c9932")
 		(at 203.394999 143.650001 180)
@@ -13690,7 +13690,7 @@
 			(uuid "eba9ec25-24bb-4159-a4e4-d88bc1033dac")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step"
+		(model "${KIPRJMOD}/libraries/P_TLV62569DBVR/TLV62569DBVR.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22021,7 +22021,7 @@
 			)
 		)
 	)
-	(footprint "J_0.5K-A-20PB:J_0.5K-A-20PB"
+	(footprint "J_0p5K-A-20PB:J_0p5K-A-20PB"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "a4899b70-aecb-43b0-9a17-cccb8c97bef2")
@@ -22722,7 +22722,7 @@
 			(uuid "fec65532-34c9-4b42-b8dd-05cf40379563")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/J_0.5K-A-20PB/J_0.5K-A-20PB.step"
+		(model "${KIPRJMOD}/libraries/J_0p5K-A-20PB/J_0p5K-A-20PB.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23045,7 +23045,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_1.6mm_M1.5"
+	(footprint "MountingHole:MountingHole_1p6mm_M1p5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "a64303b9-797a-4674-911d-254f1fe15c3a")
@@ -23064,7 +23064,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_1.6mm_M1.5"
+		(property "Value" "MountingHole_1p6mm_M1p5"
 			(at 0 2.55 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23455,7 +23455,7 @@
 			)
 		)
 	)
-	(footprint "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm"
+	(footprint "P_EA3036C:QFN-20-1EP_3x3mm_P0p4mm_EP1p65x1p65mm"
 		(layer "F.Cu")
 		(uuid "aa75dcf7-447b-4aab-b8f8-8c9de946acd0")
 		(at 183.52 108.247652)
@@ -24061,7 +24061,7 @@
 			(uuid "69b849a8-3a94-46c0-abd4-b40a2cf384bc")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/EasyEDA/EA3036C.step"
+		(model "${KIPRJMOD}/libraries/P_EA3036C/EA3036C.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30659,7 +30659,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_1.6mm_M1.5"
+	(footprint "MountingHole:MountingHole_1p6mm_M1p5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "d4612748-3b54-4b89-bf0d-1117ef50e972")
@@ -30678,7 +30678,7 @@
 				)
 			)
 		)
-		(property "Value" "MountingHole_1.6mm_M1.5"
+		(property "Value" "MountingHole_1p6mm_M1p5"
 			(at 0 2.55 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36664,7 +36664,7 @@
 			)
 		)
 	)
-	(footprint "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+	(footprint "Y_XC32M4-25p000:Crystal_SMD_3225-4Pin_3p2x2p5mm"
 		(layer "B.Cu")
 		(uuid "06762bf9-1a29-4e58-9cb5-9824c2494a2d")
 		(at 185.85 60.7)
@@ -36849,7 +36849,7 @@
 			(uuid "78040ef2-0777-4e7b-8bad-6d5ef028074a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/KiCad/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
+		(model "${KIPRJMOD}/libraries/Y_XC32M4-25p000/Y_XC32M4-25p000.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36861,7 +36861,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_0402_1005Metric"
+	(footprint "FB_BLM15PD121SN1:L_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "07ed829e-588b-4592-be66-c4bef18877cc")
 		(at 208.52 132.68 90)
@@ -37012,7 +37012,7 @@
 			(uuid "116bbb95-e16e-41b2-bf2f-f1c95a5af282")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/FB_BLM15PD121SN1/FB_BLM15PD121SN1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37682,7 +37682,7 @@
 			)
 		)
 	)
-	(footprint "testpoint:TestPoint_Pad_D1.5mm"
+	(footprint "testpoint:TestPoint_Pad_D1p5mm"
 		(layer "B.Cu")
 		(uuid "0dd592b3-a0cd-45af-8783-cf9156663e57")
 		(at 199.000001 143.2)
@@ -39396,7 +39396,7 @@
 			(uuid "56e38a5e-869b-4912-b98c-779458cea1d2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/EasyEDA/HX1188NLT.step"
+		(model "${KIPRJMOD}/libraries/T_HX1188NLT/HX1188NLT.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41350,7 +41350,7 @@
 			)
 		)
 	)
-	(footprint "Package_DFN_QFN:QFN-56-1EP_8x8mm_P0.5mm_EP5.9x5.9mm"
+	(footprint "P_LAN9500A:QFN-56-1EP_8x8mm_P0p5mm_EP5p9x5p9mm"
 		(layer "B.Cu")
 		(uuid "23e2b83b-34e0-468e-a303-710dcc67b682")
 		(at 173.72 89)
@@ -42334,7 +42334,7 @@
 			(uuid "0fc7f3b9-0fc6-4f46-8a40-d76dd9129831")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/KiCad/Package_DFN_QFN.3dshapes/QFN-56-1EP_8x8mm_P0.5mm_EP4.5x5.2mm.step"
+		(model "${KIPRJMOD}/libraries/P_LAN9500A/LAN9500A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42662,7 +42662,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_0402_1005Metric"
+	(footprint "FB_BLM15PD121SN1:L_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "2851926b-f1b0-420c-9e84-a7f9f92c4b0d")
 		(at 213.1 69.68)
@@ -42811,7 +42811,7 @@
 			(uuid "01d8f613-2416-497c-befa-f63ad436dc80")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/KiCad/Inductor_SMD.3dshapes/L_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/FB_BLM15PD121SN1/FB_BLM15PD121SN1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -43870,7 +43870,7 @@
 			(uuid "e1eed3c5-830d-459d-b03a-0a95ff810453")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/EasyEDA/TYPE-C-31-M-12.step"
+		(model "${KIPRJMOD}/libraries/J_TYPEC31M12/TYPE-C-31-M-12.step"
 			(offset
 				(xyz 0 -1.35 0)
 			)
@@ -50207,7 +50207,7 @@
 			)
 		)
 	)
-	(footprint "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+	(footprint "Y_7D024000Q01:Crystal_SMD_2016-4Pin_2p0x1p6mm"
 		(layer "B.Cu")
 		(uuid "65c7869c-3d30-4e8c-9574-ac009a25f436")
 		(at 212.05 133.95)
@@ -50394,7 +50394,7 @@
 			(uuid "364b971d-b49f-4c20-b5d3-6e1d6958b991")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_2016-4Pin_2.0x1.6mm.step"
+		(model "${KIPRJMOD}/libraries/Y_7D024000Q01/Y_7D024000Q01.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52650,7 +52650,7 @@
 			)
 		)
 	)
-	(footprint "testpoint:TestPoint_Pad_D1.5mm"
+	(footprint "testpoint:TestPoint_Pad_D1p5mm"
 		(layer "B.Cu")
 		(uuid "77632363-d7e6-46cb-90ff-cb411cd5ff60")
 		(at 195.25 144.1)
@@ -53741,7 +53741,7 @@
 			)
 		)
 	)
-	(footprint "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+	(footprint "P_W25N01GVZEIG:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
 		(layer "B.Cu")
 		(uuid "82f574da-ee9c-4f7b-89f4-afe58fda36aa")
 		(at 221.775 123.77 90)
@@ -54158,7 +54158,7 @@
 			(uuid "817ef93a-a340-4dcc-8246-d6e3013e4a5f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/EasyEDA/W25N01GVZEIG.step"
+		(model "${KIPRJMOD}/libraries/P_W25N01GVZEIG/W25N01GVZEIG.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -61754,7 +61754,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_0402_1005Metric"
+	(footprint "FB_BLM15PD121SN1:L_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "b0400ffc-02ae-492a-88ff-3957e210af0e")
 		(at 239.58 120.608333)
@@ -61905,7 +61905,7 @@
 			(uuid "e30f04a1-8667-4ba3-b6f5-bcc9f0e232bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/FB_BLM15PD121SN1/FB_BLM15PD121SN1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -61917,7 +61917,7 @@
 			)
 		)
 	)
-	(footprint "testpoint:TestPoint_Pad_D1.5mm"
+	(footprint "testpoint:TestPoint_Pad_D1p5mm"
 		(layer "B.Cu")
 		(uuid "b1a2ca0b-22b7-4e6f-af7a-0a3f1a28808b")
 		(at 182.6 82.75)
@@ -62034,7 +62034,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "testpoint:TestPoint_Pad_D1.5mm"
+	(footprint "testpoint:TestPoint_Pad_D1p5mm"
 		(layer "B.Cu")
 		(uuid "b46019f7-ea25-4d3d-bd5d-6b463e59c7cd")
 		(at 232.7 126.190454)
@@ -62151,7 +62151,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Inductor_SMD:L_0402_1005Metric"
+	(footprint "FB_BLM15PD121SN1:L_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "b501450b-c472-486e-8ea5-9b5c5ee6b3a8")
 		(at 198.77 130.09)
@@ -62302,7 +62302,7 @@
 			(uuid "cf6794c1-ca3e-4d59-99bd-c940798406d7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/FB_BLM15PD121SN1/FB_BLM15PD121SN1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -62314,7 +62314,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_0402_1005Metric"
+	(footprint "FB_BLM15PD121SN1:L_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "b62677a6-c44c-4732-af04-3d60e7c0388b")
 		(at 203.725 68.78)
@@ -62463,7 +62463,7 @@
 			(uuid "deb128ec-27a5-4b47-8ce7-87f39dc469c0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/KiCad/Inductor_SMD.3dshapes/L_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/FB_BLM15PD121SN1/FB_BLM15PD121SN1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -62475,7 +62475,7 @@
 			)
 		)
 	)
-	(footprint "testpoint:TestPoint_Pad_D1.5mm"
+	(footprint "testpoint:TestPoint_Pad_D1p5mm"
 		(layer "B.Cu")
 		(uuid "bb744a0c-bed6-4f2e-adb8-5278b9f6b6d8")
 		(at 222.500001 144.1)
@@ -63902,7 +63902,7 @@
 			)
 		)
 	)
-	(footprint "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+	(footprint "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "ca1f7e08-d111-45e3-a3a3-572390b1a947")
@@ -65259,7 +65259,7 @@
 			(uuid "60faa5fe-1a13-4532-a8ce-50b0890f9bd5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/EasyEDA/RV1106G3.step"
+		(model "${KIPRJMOD}/libraries/P_RV1106G3/RV1106G3.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -66883,7 +66883,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_0402_1005Metric"
+	(footprint "FB_BLM15PD121SN1:L_0402_1005Metric"
 		(layer "B.Cu")
 		(uuid "d862d3d3-6094-4709-bc94-a21ec5fdb4c9")
 		(at 187.58 90.249999 90)
@@ -67032,7 +67032,7 @@
 			(uuid "200d338c-123a-4cc6-abd1-52bf86d23552")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/libraries/3dmodels/KiCad/Inductor_SMD.3dshapes/L_0402_1005Metric.step"
+		(model "${KIPRJMOD}/libraries/FB_BLM15PD121SN1/FB_BLM15PD121SN1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -69628,7 +69628,7 @@
 			)
 		)
 	)
-	(footprint "testpoint:TestPoint_Pad_D1.5mm"
+	(footprint "testpoint:TestPoint_Pad_D1p5mm"
 		(layer "B.Cu")
 		(uuid "f708bc0c-eed6-4ff0-a1ed-9833bac5b197")
 		(at 191.5 144.1)

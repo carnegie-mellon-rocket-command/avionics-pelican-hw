@@ -361,7 +361,7 @@
 	(embedded_fonts no)
 	
 
-	(model "${KIPRJMOD}/libraries/3dmodels/EasyEDA/TYPE-C-31-M-12.step"
+	(model "${KIPRJMOD}/libraries/J_TYPEC31M12/TYPE-C-31-M-12.step"
 		(offset (xyz 0 -1.35 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 180))

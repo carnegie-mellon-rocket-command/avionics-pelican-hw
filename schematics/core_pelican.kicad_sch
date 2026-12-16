@@ -1630,7 +1630,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Crystal_GND24"
+		(symbol "Y_7D024000Q01:7D024000Q01"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1662,7 +1662,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Y_7D024000Q01:Crystal_SMD_2016-4Pin_2p0x1p6mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1728,7 +1728,7 @@
 					)
 				)
 			)
-			(symbol "Crystal_GND24_0_1"
+			(symbol "7D024000Q01_0_1"
 				(polyline
 					(pts
 						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
@@ -1825,7 +1825,7 @@
 					)
 				)
 			)
-			(symbol "Crystal_GND24_1_1"
+			(symbol "7D024000Q01_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 1.27)
@@ -1902,162 +1902,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Schottky"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D_Schottky"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Schottky_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Schottky_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:FerriteBead"
+		(symbol "FB_BLM15PD121SN1:BLM15PD121SN1"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2089,7 +1934,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "FB_BLM15PD121SN1:L_0402_1005Metric"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2133,7 +1978,7 @@
 					)
 				)
 			)
-			(symbol "FerriteBead_0_1"
+			(symbol "BLM15PD121SN1_0_1"
 				(polyline
 					(pts
 						(xy -2.7686 0.4064) (xy -1.7018 2.2606) (xy 2.7686 -0.3048) (xy 1.6764 -2.159) (xy -2.7686 0.4064)
@@ -2171,7 +2016,7 @@
 					)
 				)
 			)
-			(symbol "FerriteBead_1_1"
+			(symbol "BLM15PD121SN1_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.54)
@@ -3586,7 +3431,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm"
+			(property "Footprint" "P_EA3036C:QFN-20-1EP_3x3mm_P0p4mm_EP1p65x1p65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4041,7 +3886,7 @@
 					)
 				)
 			)
-			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6492,7 +6337,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(property "Footprint" "P_TLV62569DBVR:SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6659,7 +6504,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+			(property "Footprint" "P_W25N01GVZEIG:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6880,7 +6725,7 @@
 					)
 				)
 			)
-			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9367,7 +9212,7 @@
 					)
 				)
 			)
-			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11845,7 +11690,7 @@
 					)
 				)
 			)
-			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -14314,7 +14159,7 @@
 					)
 				)
 			)
-			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+			(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -24252,7 +24097,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 			(at 113.03 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -25062,7 +24907,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:FerriteBead")
+		(lib_id "FB_BLM15PD121SN1:BLM15PD121SN1")
 		(at 684.53 298.45 90)
 		(unit 1)
 		(body_style 1)
@@ -25092,7 +24937,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+		(property "Footprint" "FB_BLM15PD121SN1:L_0402_1005Metric"
 			(at 684.53 298.45 0)
 			(hide yes)
 			(show_name no)
@@ -25374,7 +25219,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm"
+		(property "Footprint" "P_EA3036C:QFN-20-1EP_3x3mm_P0p4mm_EP1p65x1p65mm"
 			(at 476.25 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -25534,7 +25379,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "testpoint:TestPoint_Pad_D1p5mm"
 			(at 334.01 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -26252,7 +26097,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 			(at 99.06 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -28114,7 +27959,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 			(at 99.06 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -28700,7 +28545,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 			(at 220.98 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -30144,7 +29989,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "testpoint:TestPoint_Pad_D1p5mm"
 			(at 367.03 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -30472,7 +30317,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:FerriteBead")
+		(lib_id "FB_BLM15PD121SN1:BLM15PD121SN1")
 		(at 608.33 275.59 90)
 		(unit 1)
 		(body_style 1)
@@ -30502,7 +30347,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+		(property "Footprint" "FB_BLM15PD121SN1:L_0402_1005Metric"
 			(at 608.33 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -31011,7 +30856,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:FerriteBead")
+		(lib_id "FB_BLM15PD121SN1:BLM15PD121SN1")
 		(at 659.13 275.59 90)
 		(unit 1)
 		(body_style 1)
@@ -31041,7 +30886,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+		(property "Footprint" "FB_BLM15PD121SN1:L_0402_1005Metric"
 			(at 659.13 275.59 0)
 			(hide yes)
 			(show_name no)
@@ -32623,7 +32468,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "testpoint:TestPoint_Pad_D1p5mm"
 			(at 334.01 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -33182,7 +33027,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "P_TLV62569DBVR:SOT-23-5"
 			(at 486.41 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -33574,7 +33419,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "testpoint:TestPoint_Pad_D1p5mm"
 			(at 367.03 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -33824,7 +33669,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Crystal_GND24")
+		(lib_id "Y_7D024000Q01:7D024000Q01")
 		(at 632.46 345.44 0)
 		(unit 1)
 		(body_style 1)
@@ -33854,7 +33699,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm"
+		(property "Footprint" "Y_7D024000Q01:Crystal_SMD_2016-4Pin_2p0x1p6mm"
 			(at 632.46 345.44 0)
 			(hide yes)
 			(show_name no)
@@ -35142,7 +34987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm"
+		(property "Footprint" "P_W25N01GVZEIG:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
 			(at 130.81 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -35569,7 +35414,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "testpoint:TestPoint_Pad_D1p5mm"
 			(at 334.01 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -36819,7 +36664,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12.3x12.3mm_P0.35mm"
+		(property "Footprint" "P_RV1106G3:QFN-128-1EP_12p3x12p3mm_P0p35mm"
 			(at 220.98 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -39571,7 +39416,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "testpoint:TestPoint_Pad_D1.5mm"
+		(property "Footprint" "testpoint:TestPoint_Pad_D1p5mm"
 			(at 334.01 219.71 0)
 			(hide yes)
 			(show_name no)
