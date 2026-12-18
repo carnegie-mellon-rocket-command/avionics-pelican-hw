@@ -6203,7 +6203,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "P_W25N01GVZEIG:W25N01GVZEIG"
+		(symbol "P_W25N02KVZEIR:W25N02KVZEIR"
 			(pin_names
 				(offset 1.016)
 			)
@@ -6222,7 +6222,7 @@
 					)
 				)
 			)
-			(property "Value" "W25N01GVZEIG"
+			(property "Value" "W25N02KVZEIR"
 				(at 0 -26.82 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6232,7 +6232,7 @@
 					)
 				)
 			)
-			(property "Footprint" "P_W25N01GVZEIG:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
+			(property "Footprint" "P_W25N02KVZEIR:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6265,7 +6265,7 @@
 					)
 				)
 			)
-			(symbol "W25N01GVZEIG_1_1"
+			(symbol "W25N02KVZEIR_1_1"
 				(rectangle
 					(start 0 0)
 					(end 22.86 -20.32)
@@ -34572,7 +34572,7 @@
 		)
 	)
 	(symbol
-		(lib_id "P_W25N01GVZEIG:W25N01GVZEIG")
+		(lib_id "P_W25N02KVZEIR:W25N02KVZEIR")
 		(at 130.81 356.87 0)
 		(unit 1)
 		(body_style 1)
@@ -34593,7 +34593,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "W25N01GVZEIG"
+		(property "Value" "W25N02KVZEIR"
 			(at 94.234 354.076 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34604,7 +34604,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "P_W25N01GVZEIG:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
+		(property "Footprint" "P_W25N02KVZEIR:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
 			(at 130.81 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -34637,7 +34637,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C907680"
+		(property "LCSC Part #" "C3010298"
 			(at 130.81 356.87 0)
 			(hide yes)
 			(show_name no)
@@ -34648,7 +34648,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25N01GVZEIG"
+		(property "MPN" "W25N02KVZEIR"
 			(at 130.81 356.87 0)
 			(hide yes)
 			(show_name no)

@@ -373,7 +373,7 @@
 	(embedded_fonts no)
 	
 
-	(model "${KIPRJMOD}/libraries/P_W25N01GVZEIG/W25N01GVZEIG.step"
+	(model "${KIPRJMOD}/libraries/P_W25N02KVZEIR/W25N02KVZEIR.step"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

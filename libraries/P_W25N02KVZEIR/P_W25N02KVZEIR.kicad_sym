@@ -2,7 +2,7 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "W25N01GVZEIG"
+	(symbol "W25N02KVZEIR"
 		(pin_names
 			(offset 1.016)
 		)
@@ -21,7 +21,7 @@
 				)
 			)
 		)
-		(property "Value" "W25N01GVZEIG"
+		(property "Value" "W25N02KVZEIR"
 			(at 0 -26.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "P_W25N01GVZEIG:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
+		(property "Footprint" "P_W25N02KVZEIR:WSON-8-1EP_8x6mm_P1p27mm_EP3p4x4p3mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64,7 +64,7 @@
 				)
 			)
 		)
-		(symbol "W25N01GVZEIG_1_1"
+		(symbol "W25N02KVZEIR_1_1"
 			(rectangle
 				(start 0 0)
 				(end 22.86 -20.32)
