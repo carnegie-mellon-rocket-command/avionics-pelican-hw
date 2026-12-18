@@ -19,9 +19,22 @@
 # Assumes ~1A load on VCC_5V0 (=> ~2A boost input at 3.0V cell), VUSB limited by charger ILIM (~1.46A), charge current ~1A.
 (rule "Power 2A min width"
 	(severity warning)
-	(condition "A.NetName == 'VBAT' || A.NetName == 'VBAT_GATE' || A.NetName == 'VBAT_PROT' || A.NetName == '/Power/BOOST_IN' || A.NetName == 'Net-(BOOST_U202-SW)' || A.NetName == 'Net-(Q202-PadS)'")
+	(condition "A.NetName == 'VBAT' || A.NetName == 'VBAT_GATE' || A.NetName == 'VBAT_PROT' || A.NetName == '/Power/BOOST_IN' || A.NetName == 'Net-(BOOST_U202-SW)' || A.NetName == '/Power/VBAT_PROT'")
 	(constraint track_width (min 0.5mm)))
 
+(rule "5V and buck switch min width"
+	(severity warning)
+	(condition "A.NetName == 'VCC_5V0' || A.NetName == 'Net-(U302-LX1)' || A.NetName == 'Net-(U302-LX2)' || A.NetName == 'Net-(U302-LX3)' || A.NetName == 'Net-(U303-SW)'")
+	(constraint track_width (min 0.3mm)))
+# Power vias: 2A nets 0.9/0.5, ~1.5A nets 0.8/0.4 (a 0.3 mm drill carries about 1A)
+(rule "2A via size"
+	(severity warning)
+	(condition "A.Type == 'Via' && (A.NetName == 'VBAT' || A.NetName == 'VBAT_GATE' || A.NetName == '/Power/VBAT_PROT' || A.NetName == '/Power/BOOST_IN' || A.NetName == 'Net-(BOOST_U202-SW)')")
+	(constraint via_diameter (min 0.9mm)))
+(rule "1A5 via size"
+	(severity warning)
+	(condition "A.Type == 'Via' && (A.NetName == 'VUSB' || A.NetName == 'VCC_5V0' || A.NetName == '/Core/VDD_0V9' || A.NetName == 'Net-(U302-LX1)' || A.NetName == 'Net-(U302-LX2)' || A.NetName == 'Net-(U302-LX3)' || A.NetName == 'Net-(U303-SW)')")
+	(constraint via_diameter (min 0.8mm)))
 (rule "VUSB min width"
 	(severity warning)
 	(condition "A.NetName == 'VUSB'")
@@ -32,14 +45,10 @@
 
 (rule "ETH RX intra-pair skew" (condition "A.inDiffPair('ETH_RX')") (constraint skew (max 1mm)))
 
-(rule "Bridge TX intra-pair skew" (condition "A.inDiffPair('*LAN_TX')") (constraint skew (max 1mm)))
 
-(rule "Bridge RX intra-pair skew" (condition "A.inDiffPair('*LAN_RX')") (constraint skew (max 1mm)))
 
-(rule "Bridge USB intra-pair skew" (condition "A.inDiffPair('*BR_USB')") (constraint skew (max 0.25mm)))
 
 (rule "Main connector USB intra-pair skew" (condition "A.inDiffPair('*USB_CONN_MAIN')") (constraint skew (max 0.25mm)))
-(rule "Bridge connector USB intra-pair skew" (condition "A.inDiffPair('*USB_CONN_ETH')") (constraint skew (max 0.25mm)))
 
 (rule "CSI CLK intra-pair skew"
 	(condition "A.inDiffPair('CSI_CLK')")
@@ -52,3 +61,17 @@
 (rule "CSI D1 intra-pair skew"
 	(condition "A.inDiffPair('CSI_D1')")
 	(constraint skew (max 0.5mm)))
+# ETH class is 0.25 mm; SoC pads are 0.15 mm apart (JLCPCB SMD pad minimum), so allow 0.15 mm inside U301 only
+(rule "ETH fine-pitch at SoC"
+	(condition "A.NetClass == 'ETH' && (A.insideCourtyard('U301') || B.insideCourtyard('U301'))")
+	(constraint clearance (min 0.15mm)))
+
+# MIC_M501 + pad is ringed by GND pads: 0.5/0.2 via-in-pad (0.15 mm annular, JLCPCB minimum). Elsewhere keep 0.3 mm drills.
+(rule "Via drill 0.3 except mic + pad"
+	(condition "A.Type == 'Via' && A.NetName != 'Net-(MIC_M501-+)'")
+	(constraint hole_size (min 0.3mm)))
+
+# Pad necks: fine-pitch parts (MUX_U201 etc.) can't take 0.5 mm power tracks at the pads, so allow narrow necks inside the rule areas named 'Neck: *'
+(rule "Power pad necks"
+	(condition "A.insideArea('Neck: MUX_U201') || A.insideArea('Neck: R204') || A.insideArea('Neck: BOOST_U202')")
+	(constraint track_width (min 0.2mm)))

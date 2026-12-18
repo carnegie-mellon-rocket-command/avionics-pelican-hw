@@ -60,13 +60,13 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.2,
+          "min_clearance": 0.3,
           "min_island_area": 9.9999993548,
           "min_thickness": 0.2,
           "pad_connection": 1,
           "remove_islands": 1,
-          "thermal_relief_gap": 0.2,
-          "thermal_relief_spoke_width": 0.2
+          "thermal_relief_gap": 0.3,
+          "thermal_relief_spoke_width": 0.3
         }
       },
       "diff_pair_dimensions": [],
@@ -145,14 +145,14 @@
         "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.254,
-        "min_hole_to_hole": 0.5,
+        "min_hole_to_hole": 0.45,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.15,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.15,
-        "min_text_height": 1.0,
-        "min_text_thickness": 0.15,
-        "min_through_hole_diameter": 0.3,
+        "min_text_height": 0.5,
+        "min_text_thickness": 0.1,
+        "min_through_hole_diameter": 0.2,
         "min_track_width": 0.127,
         "min_via_annular_width": 0.13,
         "min_via_diameter": 0.45,
@@ -163,9 +163,9 @@
         {
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
-          "td_onsmdpad": true,
+          "td_onsmdpad": false,
           "td_ontrackend": false,
-          "td_onvia": true
+          "td_onvia": false
         }
       ],
       "teardrop_parameters": [
@@ -522,7 +522,7 @@
         "bus_width": 12,
         "clearance": 0.15,
         "diff_pair_gap": 0.15,
-        "diff_pair_width": 0.15,
+        "diff_pair_width": 0.19,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -540,7 +540,7 @@
         "bus_width": 12,
         "clearance": 0.25,
         "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.22,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -594,7 +594,7 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.15,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.27,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -1072,7 +1072,7 @@
         "uuid": "03ccc822-2fac-4029-af97-539e9460fe35"
       }
     ],
-    "used_designators": "TP1-2,TP301-302,CN201,J1-7,J201-202,J301,J401,J501,J601,J701,J801,LED303_DEBUG301,M1,M801,LED1-9,LED201,LED301-303,LED401,LED601,U201_MUX201,R1-37,R201-222,R301-305,R401-402,R501-504,R601-603,R701-702,R801,J202_SW201,USB701,L1,L201,#PWR1-103,#PWR201-241,#PWR301,#PWR334-335,#PWR384-386,#PWR401-406,#PWR501-508,#PWR601-609,#PWR701-705,#PWR709,#PWR801-802,Q1-5,Q201-205,Q601,SW1-3,SW301-302,J601_MIPI601,J401_uSD401,SW302_PROG301,C1-27,C201-212,C301-302,C401,C501,C601-602,C701-704,C801-802,J501_USBC501,LED601_CAM601,D1,D501,J701_ETH701,U1-4,U201-203,U301,J201_BAT201,U301_SOC301,M801_MIC801,LED301_ALIVE301,JTAG_TP303-305,LED401_STORE401,LED201_BAT201,U202_BOOST201,J301_UART301,D501_ESD501,SW301_BOOT301,UART_TP301,U203_CHG201,LED302_UART301",
+    "used_designators": "TP1-2,TP301-302,M1,M801,CN201,LED303_DEBUG301,J1-7,J201-202,J301,J401,J501,J601,J701,J801,LED1-9,LED201,LED301-303,LED401,LED601,R1-37,R201-222,R301-305,R401-402,R501-504,R601-603,R701-702,R801,U201_MUX201,J202_SW201,L1,L201,USB701,#PWR1-103,#PWR201-241,#PWR301,#PWR334-335,#PWR384-386,#PWR401-406,#PWR501-508,#PWR601-609,#PWR701-705,#PWR709,#PWR801-802,Q1-5,Q201-205,Q601,SW1-3,SW301-302,J601_MIPI601,J401_uSD401,SW302_PROG301,C1-27,C201-212,C301-302,C401,C501,C601-602,C701-704,C801-802,J501_USBC501,LED601_CAM601,D1,D501,J701_ETH701,U1-4,U201-203,U301,J201_BAT201,U301_SOC301,M801_MIC801,LED301_ALIVE301,JTAG_TP303-305,LED401_STORE401,LED201_BAT201,U202_BOOST201,J301_UART301,U203_CHG201,D501_ESD501,UART_TP301,SW301_BOOT301,LED302_UART301",
     "variants": []
   },
   "sheets": [

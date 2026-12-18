@@ -153,7 +153,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin passive line
 				(at -12.7 11.43 0)
 				(length 5.08)
 				(name "VBUS1"
@@ -333,7 +333,7 @@
 					)
 				)
 			)
-			(pin power_out line
+			(pin passive line
 				(at -12.7 -13.97 0)
 				(length 5.08)
 				(name "VBUS3"

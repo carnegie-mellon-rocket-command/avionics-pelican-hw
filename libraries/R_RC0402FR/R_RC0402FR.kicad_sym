@@ -18,9 +18,6 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
     (symbol "RC0402FR-07100RL_1_1"
       (polyline
         (pts
@@ -171,9 +168,6 @@
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "ki_locked" "" (id 5) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (symbol "RC0402FR-07200RL_1_1"
@@ -328,9 +322,6 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
     (symbol "RC0402FR-07590RL_1_1"
       (polyline
         (pts
@@ -481,9 +472,6 @@
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "ki_locked" "" (id 5) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (symbol "RC0402FR-071K00L_1_1"
@@ -638,9 +626,6 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
     (symbol "RC0402FR-071K21L_1_1"
       (polyline
         (pts
@@ -791,9 +776,6 @@
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "ki_locked" "" (id 5) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (symbol "RC0402FR-074K7L_1_1"
@@ -948,9 +930,6 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
     (symbol "RC0402FR-076K04L_1_1"
       (polyline
         (pts
@@ -1101,9 +1080,6 @@
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "ki_locked" "" (id 5) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (symbol "RC0402FR-0710KL_1_1"
@@ -1258,9 +1234,6 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
     (symbol "RC0402FR-07100KL_1_1"
       (polyline
         (pts
@@ -1411,9 +1384,6 @@
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "ki_locked" "" (id 5) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (symbol "RC0402FR-07200KL_1_1"
@@ -1568,9 +1538,6 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
     (symbol "RC0402FR-07330KL_1_1"
       (polyline
         (pts
@@ -1723,9 +1690,6 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
     (symbol "RC0402FR-07768KL_1_1"
       (polyline
         (pts
@@ -1876,9 +1840,6 @@
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "ki_locked" "" (id 5) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (symbol "RC0402FR-07887RL_1_1"
@@ -2034,9 +1995,6 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
     (symbol "RC0402FR-072K2L_1_1"
       (polyline
         (pts
@@ -2189,9 +2147,6 @@
     (property "ki_locked" "" (id 5) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
     (symbol "RC0402FR-075K1L_1_1"
       (polyline
         (pts
@@ -2342,9 +2297,6 @@
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "ki_locked" "" (id 5) (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "RC0402N_YAG RC0402N_YAG-M RC0402N_YAG-L" (id 6) (at 0 0 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (symbol "RC0402FR-071K10L_1_1"
