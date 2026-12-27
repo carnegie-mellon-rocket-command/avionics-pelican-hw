@@ -3592,6 +3592,215 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "R_0402WGF7683TCE:0402WGF7683TCE"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 5.715 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "768K"
+				(at 6.35 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "R_0402WGF7683TCE:R_0402WGF7683TCE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C27017.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "0402WGF7683TCE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "0402WGF7683TCE_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 3.175 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 1.27) (xy 4.445 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -1.27) (xy 5.715 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.715 1.27) (xy 6.985 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.985 -1.27) (xy 8.255 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.255 1.27) (xy 9.525 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 -1.27) (xy 10.16 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "R_RC0402FR:RC0402FR-07100KL"
 			(body_styles demorgan)
 			(pin_names
@@ -7661,7 +7870,7 @@
 			(embedded_fonts no)
 		)
 		(symbol "power:GND"
-			(power)
+			(power global)
 			(pin_numbers
 				(hide yes)
 			)
@@ -7672,17 +7881,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "#PWR"
 				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Value" "GND"
 				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -7691,38 +7906,46 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "GND_0_1"
@@ -8154,158 +8377,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "R_0402WGF7683TCE:0402WGF7683TCE" (pin_names (offset 0.254)) (in_bom yes) (on_board yes)
-		    (property "Reference" "R" (id 0) (at 5.715 3.81 0)
-		      (effects (font (size 1.524 1.524)))
-		    )
-		    (property "Value" "768K" (id 1) (at 6.35 -3.81 0)
-		      (effects (font (size 1.524 1.524)))
-		    )
-		    (property "Footprint" "R_0402WGF7683TCE:R_0402WGF7683TCE" (id 2) (at 0 0 0)
-		      (effects (font (size 1.27 1.27) italic) hide)
-		    )
-		    (property "Datasheet" "https://www.lcsc.com/datasheet/C27017.pdf" (id 3) (at 0 0 0)
-		      (effects (font (size 1.27 1.27) italic) hide)
-		    )
-		    (property "ki_keywords" "0402WGF7683TCE" (id 4) (at 0 0 0)
-		      (effects (font (size 1.27 1.27)) hide)
-		    )
-		    (property "ki_locked" "" (id 5) (at 0 0 0)
-		      (effects (font (size 1.27 1.27)) hide)
-		    )
-		    (symbol "0402WGF7683TCE_1_1"
-		      (polyline
-		        (pts
-		          (xy 3.175 1.27)
-		          (xy 4.445 -1.27)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy 4.445 -1.27)
-		          (xy 5.715 1.27)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy 5.715 1.27)
-		          (xy 6.985 -1.27)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy 6.985 -1.27)
-		          (xy 8.255 1.27)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy 8.255 1.27)
-		          (xy 9.525 -1.27)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy 2.54 0)
-		          (xy 3.175 1.27)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy 9.525 -1.27)
-		          (xy 10.16 0)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (pin passive line (at 12.7 0 180) (length 2.54)
-		        (name "" (effects (font (size 1.27 1.27))))
-		        (number "1" (effects (font (size 1.27 1.27))))
-		      )
-		      (pin passive line (at 0 0 0) (length 2.54)
-		        (name "" (effects (font (size 1.27 1.27))))
-		        (number "2" (effects (font (size 1.27 1.27))))
-		      )
-		    )
-		    (symbol "0402WGF7683TCE_1_2"
-		      (polyline
-		        (pts
-		          (xy 0 2.54)
-		          (xy -1.27 3.175)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy -1.27 3.175)
-		          (xy 1.27 4.445)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy 1.27 4.445)
-		          (xy -1.27 5.715)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy -1.27 5.715)
-		          (xy 1.27 6.985)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy -1.27 8.255)
-		          (xy 1.27 9.525)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy 1.27 9.525)
-		          (xy 0 10.16)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (polyline
-		        (pts
-		          (xy 1.27 6.985)
-		          (xy -1.27 8.255)
-		        )
-		        (stroke (width 0.2032) (type default) (color 0 0 0 0))
-		        (fill (type none))
-		      )
-		      (pin passive line (at 0 12.7 270) (length 2.54)
-		        (name "" (effects (font (size 1.27 1.27))))
-		        (number "1" (effects (font (size 1.27 1.27))))
-		      )
-		      (pin passive line (at 0 0 90) (length 2.54)
-		        (name "" (effects (font (size 1.27 1.27))))
-		        (number "2" (effects (font (size 1.27 1.27))))
-		      )
-		    )
-		  )
 	)
 	(rectangle
 		(start 231.14 55.88)
@@ -8696,12 +8767,6 @@
 		(uuid "dbe19361-1fff-4dde-92cc-feff60a9d9d8")
 	)
 	(junction
-		(at 265.43 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed5798d1-52ac-4596-8008-1148fcbbe278")
-	)
-	(junction
 		(at 250.19 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8724,6 +8789,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff933c21-4160-496a-80c1-922309520f6a")
+	)
+	(no_connect
+		(at 287.02 99.06)
+		(uuid "8fc3e86a-e25e-450b-976c-a4583563d783")
 	)
 	(no_connect
 		(at 287.02 101.6)
@@ -8951,16 +9020,6 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 99.06) (xy 265.43 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32554fe0-e4ba-4608-9f72-dab2a94db8b1")
-	)
-	(wire
-		(pts
 			(xy 336.55 179.07) (xy 349.25 179.07)
 		)
 		(stroke
@@ -9061,7 +9120,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 96.52) (xy 265.43 99.06)
+			(xy 265.43 96.52) (xy 265.43 104.14)
 		)
 		(stroke
 			(width 0)
@@ -9298,16 +9357,6 @@
 			(type default)
 		)
 		(uuid "84940426-5758-4f54-a0f2-a09bdb1d51a2")
-	)
-	(wire
-		(pts
-			(xy 265.43 99.06) (xy 287.02 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8684ebc6-44bc-4094-9af8-1e615bf2cb23")
 	)
 	(wire
 		(pts
