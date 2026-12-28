@@ -18,6 +18,7 @@ OFFSETS = {
     "C570857": -90,  # EA3036C
     "C141836": 180,  # TLV62569
     "C3235557": -90, # TPS2116
+    "C434449": 180,  # SZYY0402YG LED (bottom side)
 }
 
 with (ROOT / "jlcpcb/BOM.csv").open() as f:
