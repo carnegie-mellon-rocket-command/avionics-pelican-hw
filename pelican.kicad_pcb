@@ -43504,7 +43504,7 @@
 		(uuid "5b6876d7-5a42-46ad-9dcd-ff73742f2ecb")
 		(at 201.87 134.53 180)
 		(tags "SZYY0402YG")
-		(property "Reference" "UART_LED302"
+		(property "Reference" "HEALTH_LED302"
 			(at 0 4 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -43697,7 +43697,7 @@
 			(at 0.42 0 180)
 			(size 0.5 0.54)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "Net-(UART_LED302-A)")
+			(net "Net-(HEALTH_LED302-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(teardrops
@@ -51823,7 +51823,7 @@
 			(at -0.556 0 90)
 			(size 0.6548 0.508)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "Net-(UART_LED302-A)")
+			(net "Net-(HEALTH_LED302-A)")
 			(pintype "passive")
 			(teardrops
 				(best_length_ratio 0.5)
@@ -76483,7 +76483,7 @@
 			(justify right)
 		)
 	)
-	(gr_text "HEALTH"
+	(gr_text "ALIVE"
 		(at 198.37 135.7 0)
 		(layer "B.SilkS")
 		(uuid "f02e1761-812e-46e9-b99b-fc1b038871d5")
@@ -76496,7 +76496,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "ALIVE"
+	(gr_text "HEALTH"
 		(at 201.3 135.7 0)
 		(layer "B.SilkS")
 		(uuid "444da31c-b8f8-4cd2-aa94-d0d90ac93b8a")
@@ -92055,7 +92055,7 @@
 		(end 201.422 134.502)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "Net-(UART_LED302-A)")
+		(net "Net-(HEALTH_LED302-A)")
 		(uuid "0ea8e2cd-24ee-4f97-9ab5-55cf2a7a7623")
 	)
 	(segment
@@ -92063,7 +92063,7 @@
 		(end 201.45 134.53)
 		(width 0.2)
 		(layer "B.Cu")
-		(net "Net-(UART_LED302-A)")
+		(net "Net-(HEALTH_LED302-A)")
 		(uuid "7c3145e4-dd46-434b-8d8c-7d2e1e713b13")
 	)
 	(segment
@@ -114204,7 +114204,7 @@
 		)
 	)
 	(zone
-		(net "Net-(UART_LED302-A)")
+		(net "Net-(HEALTH_LED302-A)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30306)
@@ -120271,7 +120271,7 @@
 		)
 	)
 	(zone
-		(net "Net-(UART_LED302-A)")
+		(net "Net-(HEALTH_LED302-A)")
 		(layer "B.Cu")
 		(hatch none 0.1)
 		(priority 30291)

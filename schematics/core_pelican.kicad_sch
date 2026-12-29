@@ -30496,7 +30496,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b6840b2-70de-4217-8754-ec29b3bcc9c5")
-		(property "Reference" "UART_LED302"
+		(property "Reference" "HEALTH_LED302"
 			(at 366.52 240.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30605,7 +30605,7 @@
 		(instances
 			(project "pelican"
 				(path "/03ccc822-2fac-4029-af97-539e9460fe35/c2f7e557-87bd-48d4-8cf1-e69c1d4630c4"
-					(reference "UART_LED302")
+					(reference "HEALTH_LED302")
 					(unit 1)
 				)
 			)
