@@ -76484,7 +76484,7 @@
 		)
 	)
 	(gr_text "ALIVE"
-		(at 198.37 135.7 0)
+		(at 198.26 135.7 0)
 		(layer "B.SilkS")
 		(uuid "f02e1761-812e-46e9-b99b-fc1b038871d5")
 		(effects
@@ -76497,7 +76497,7 @@
 		)
 	)
 	(gr_text "HEALTH"
-		(at 201.3 135.7 0)
+		(at 201.87 135.7 0)
 		(layer "B.SilkS")
 		(uuid "444da31c-b8f8-4cd2-aa94-d0d90ac93b8a")
 		(effects
